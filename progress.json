@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:02:18.147Z",
+  "generated_at": "2026-12-30T21:07:04.666Z",
   "items": {
     "problem:947": {
       "kind": "problem",
@@ -62,9 +62,9 @@
       "url": "https://www.deep-ml.com/problems/106",
       "path": "problems/0106-train-logistic-regression-with-gradient-descent",
       "first_solved_at": "2026-12-30T21:02:16.366Z",
-      "last_pushed_at": "2026-12-30T21:02:16.366Z",
+      "last_pushed_at": "2026-12-30T21:07:03.029Z",
       "language": "python",
-      "lines": 29
+      "lines": 35
     }
   }
 }
